@@ -43,7 +43,7 @@ End-to-end Purple Team: Kerberoasting & Pass-the-Hash attacks → custom Wazuh d
 Home SOC lab: SIEM deployment, endpoint monitoring, port scan & brute force detection with custom rules and full alert evidence.
 
 #### 🎯 [MITRE ATT&CK Detection Coverage](https://github.com/Assem8ler/mitre-attack-detection-coverage) — *in progress*
-Systematic detection engineering: custom Wazuh rules mapped to MITRE ATT&CK techniques, validated with Atomic Red Team.
+Systematic detection engineering: custom Wazuh rules mapped to MITRE ATT&CK techniques, validated with Atomic Red Team / native Windows tooling. 6 techniques validated in-lab, 10 cumulative.
 
 ---
 
