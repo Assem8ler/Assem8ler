@@ -42,9 +42,9 @@ End-to-end Purple Team: Kerberoasting & Pass-the-Hash attacks → custom Wazuh d
 #### 🏠 [Wazuh SIEM Fundamentals](https://github.com/Assem8ler/wazuh-siem-fundamentals)
 Home SOC lab: SIEM deployment, endpoint monitoring, port scan & brute force detection with custom rules and full alert evidence.
 
-#### 🎯 MITRE ATT&CK Detection Coverage — v1.0 released
+#### 🎯 MITRE ATT&CK Detection Coverage — v1.1 released
 
-Systematic detection engineering: custom Wazuh rules mapped to MITRE ATT&CK techniques, validated with attack + benign tests. 6 techniques validated in-lab, 10 cumulative, 6 portable Sigma rules, live interactive coverage map on GitHub Pages.
+Systematic detection engineering: custom Wazuh rules mapped to MITRE ATT&CK techniques, validated with attack + benign tests. 7 techniques validated in-lab, 11 cumulative, 7 portable Sigma rules, live interactive coverage map on GitHub Pages.
 
 Live map: [assem8ler.github.io/mitre-attack-detection-coverage/coverage-explorer.html](https://assem8ler.github.io/mitre-attack-detection-coverage/coverage-explorer.html)
 
