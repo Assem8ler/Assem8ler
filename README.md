@@ -15,7 +15,7 @@ Cybersecurity analyst focused on **Security Operations** and **Detection Enginee
 I build home labs, simulate real attacks and engineer custom detection rules —
 because understanding how attacks work is the only way to detect them well.
 
-- 🔭 Currently working on: **MITRE ATT&CK detection coverage map for Wazuh SIEM**
+- 🔭 Currently working on: expanding ATT&CK coverage past the home-lab telemetry gap (interactive process-creation / RDP alerting)
 - 🌱 Currently learning: **Sigma rules, threat hunting methodology**
 - 💬 Ask me about: **Wazuh, SIEM deployment, AD attacks & detection, MITRE ATT&CK**
 - 📫 Open to: **SOC Analyst / Detection Engineer positions**
