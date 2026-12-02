@@ -2,7 +2,7 @@
 <h3 align="center">SOC Analyst | Detection Engineering | Purple Team</h3>
 
 <p align="center">
-  <a href="https://assem8ler.github.io/site">🌐 Portfolio</a> •
+  <a href="https://assem8ler.github.io/mitre-attack-detection-coverage/">🌐 Portfolio</a> •
   <a href="https://tryhackme.com/p/Assem8ler">🏴 TryHackMe</a> •
   <a href="mailto:assembler998@gmail.com">📧 Email</a>
 </p>
