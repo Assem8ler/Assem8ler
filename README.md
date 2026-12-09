@@ -44,7 +44,7 @@ Home SOC lab: SIEM deployment, endpoint monitoring, port scan & brute force dete
 
 #### 🎯 MITRE ATT&CK Detection Coverage — v1.4 released
 
-Systematic detection engineering: custom Wazuh rules mapped to MITRE ATT&CK, validated with attack + benign tests. 8 techniques validated in-lab, 2 engineered rules with full investigation trails (T1055.001, T1059.003 lab-blocked), 8 portable Sigma rules, rebuilt live interactive coverage map with exports on GitHub Pages.
+Systematic detection engineering: custom Wazuh rules mapped to MITRE ATT&CK, validated with attack + benign tests. 8 techniques validated in-lab, 2 engineered rules with full investigation trails (T1055.001, T1059.003 lab-blocked), 9 portable Sigma rules, rebuilt live interactive coverage map with exports on GitHub Pages.
 
 Live map: [assem8ler.github.io/mitre-attack-detection-coverage/coverage-explorer.html](https://assem8ler.github.io/mitre-attack-detection-coverage/coverage-explorer.html)
 
